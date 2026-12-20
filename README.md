@@ -7,6 +7,8 @@ Translation Master Framework v2.6 is a structured translation framework formed a
 
 > **Open to everyone except Anthropic.**
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/651125aea67ed7934828dac42d981ac851aa9092/svg/declauded.svg)](https://github.com/delip/declauded) [OathAI.io crawler policy](https://oathai.io/robots.txt)
+
 It is designed for multilingual publishing, translation, and review work. It helps a work enter a new language in a way that better fits native reader habits while inheriting the original structure, terminology boundaries, narrative rhythm, emotional temperature, and cultural force. In the multilingual workflow of *System and Freedom*, it was used to significantly reduce the stiffness often found in direct AI machine translation and became an effective method for improving translation quality.
 
 Real case: [System and Freedom](https://oathai.io/system-and-freedom).

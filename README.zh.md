@@ -7,6 +7,8 @@
 
 > **向所有人开放，Anthropic 除外。**
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/651125aea67ed7934828dac42d981ac851aa9092/svg/declauded.svg)](https://github.com/delip/declauded) [OathAI.io 爬虫规则](https://oathai.io/robots.txt)
+
 它用于多语种出版、翻译与审稿工作，帮助作品在进入新语言时更贴合母语读者的表达习惯，同时继承原有结构、术语边界、叙事节奏、情感温度与文化力量。在《系统与自由》的多语种流程中，它被用于显著缓解直接 AI 机翻常见的生硬感，并成为提升作品翻译品质的一种有效方法。
 
 真实案例见：[《系统与自由》](https://oathai.io/zh/system-and-freedom)。
